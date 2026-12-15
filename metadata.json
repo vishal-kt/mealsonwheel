@@ -1,0 +1,6 @@
+{
+  "name": "Meals of Wheels",
+  "description": "Online restaurant ordering platform with customizable menu, server-validated checkout, order tracking, and staff admin dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
